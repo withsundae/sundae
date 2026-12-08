@@ -29,8 +29,8 @@ Sundae shows the `#Preview` blocks in your SwiftUI and UIKit code on a real iOS 
 
 ## Install
 
-1. Download the latest `Sundae-<version>.zip` from [Releases](https://github.com/withsundae/sundae/releases/latest).
-2. Unzip it and move **Sundae.app** to your Applications folder.
+1. Download the latest `Sundae-<version>.dmg` from [Releases](https://github.com/withsundae/sundae/releases/latest).
+2. Open it and drag **Sundae** to **Applications**. Run it from Applications, not from the disk image or Downloads, so it can update itself.
 3. Open Sundae, then open a Swift file or your project's folder.
 
 Sundae needs Xcode installed with an iOS 18 or later Simulator runtime. Xcode doesn't need to be running.
@@ -52,12 +52,8 @@ For any other client that reads an `mcpServers` file, use **Copy MCP JSON…** i
 
 Sundae installs signed updates by itself. Choose **Sundae → Check for Updates…** at any time, or turn on automatic updates in Settings. The **Tip (Nightly)** channel also gets prerelease builds.
 
+Sundae is in beta. Each beta stops working on a date shown in its release notes; Sundae then offers to install the latest one.
+
 ## Feedback
 
 A preview that works in Xcode but not in Sundae is a bug. [Open an issue](https://github.com/withsundae/sundae/issues/new) and attach the zip that **Help → Collect Diagnostics…** saves to your Desktop.
-
-<br>
-
-<p align="center">
-  <sub>The <code>updates</code> prerelease holds the automatic update feed and isn't an app download.</sub>
-</p>
