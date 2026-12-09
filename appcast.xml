@@ -4,6 +4,15 @@
         <title>Sundae</title>
         <item>
             <title>0.1.0</title>
+            <pubDate>Wed, 09 Dec 2026 11:27:31 -0800</pubDate>
+            <sparkle:version>2026120901</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/withsundae/sundae/releases/download/v0.1.0-beta.2/Sundae-v0.1.0-beta.2.zip" length="27378328" type="application/octet-stream" sparkle:edSignature="USQA22AOOQoshEqTkSukh31ZfKeZE4m5CstaioxUEb0UnB3KZshWRGBRjg5n9bma44QHn+G/ljvZ85sMDk/HAw==" />
+        </item>
+    <item>
+            <title>0.1.0</title>
             <pubDate>Tue, 08 Dec 2026 13:43:02 -0800</pubDate>
             <sparkle:version>2026120801</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
